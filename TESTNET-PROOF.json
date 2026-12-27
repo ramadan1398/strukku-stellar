@@ -1,0 +1,69 @@
+{
+  "network": "testnet",
+  "txHash": "86e0f86d46915dedb7a4b993c5d09a146cc55f7cafac0750476af123b7d6f246",
+  "ledger": 6463989,
+  "explorer": "https://stellar.expert/explorer/testnet/tx/86e0f86d46915dedb7a4b993c5d09a146cc55f7cafac0750476af123b7d6f246",
+  "payer": "GCZC7VALBCHKV3TZV2V6TQ6BRAE62N6TFOPXYKHWWHVI3DT6UJK2BOMO",
+  "recipients": [
+    {
+      "destination": "GBBAIXIYM5RYQCKLSH5RA23PLRSOWL7QBYS7SAR23PI4DTDCRD4QKH7D",
+      "amountXlm": 1.8333,
+      "name": "Sari",
+      "shareIdr": 18333
+    },
+    {
+      "destination": "GDSBH2H5JGLUFVXRFKG7WWI4QO7OJZZ5KLBPTHIY3CHAGXBFXRMAIRAF",
+      "amountXlm": 1.8333,
+      "name": "Budi",
+      "shareIdr": 18333
+    }
+  ],
+  "ledgerEntry": {
+    "app": "strukku-stellar",
+    "version": 1,
+    "merchant": "Warung Bu Tini",
+    "items": [
+      {
+        "name": "Nasi Ayam",
+        "qty": 2,
+        "amount": 40000
+      },
+      {
+        "name": "Es Teh",
+        "qty": 2,
+        "amount": 10000
+      },
+      {
+        "name": "Kerupuk",
+        "qty": 1,
+        "amount": 5000
+      }
+    ],
+    "totalIdr": 55000,
+    "printedTotal": 55000,
+    "arithmeticOk": true,
+    "splits": [
+      {
+        "name": "Ramadhan",
+        "shareIdr": 18334
+      },
+      {
+        "name": "Sari",
+        "shareIdr": 18333
+      },
+      {
+        "name": "Budi",
+        "shareIdr": 18333
+      }
+    ],
+    "ts": "2026-12-27T03:53:05.869Z",
+    "hash": "1421beb4c84a90acb33e6c1a659c7718ef1d90530a9fdf9a3596068e80b5fa3d"
+  },
+  "verification": {
+    "memoType": "hash",
+    "memoHex": "1421beb4c84a90acb33e6c1a659c7718ef1d90530a9fdf9a3596068e80b5fa3d",
+    "match": true,
+    "successful": true
+  },
+  "ranAt": "2026-12-27T03:53:25.037Z"
+}
