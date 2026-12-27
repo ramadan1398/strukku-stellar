@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StrukKu Stellar — split the receipt, anchor the proof</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0b1020;color:#e8ecf8;margin:0;padding:2rem 1rem}
+main{max-width:760px;margin:auto}h1{font-size:2.2rem;margin:.2em 0}
+.card{background:#151c36;border:1px solid #2a3560;border-radius:14px;padding:1.2rem;margin:1rem 0}
+code{word-break:break-all;color:#8fd3ff}a{color:#8fd3ff}
+.tag{display:inline-block;background:#1d2a52;border-radius:99px;padding:.15em .7em;font-size:.85em}
+</style></head><body><main>
+<span class="tag">Stellar Hacks: Full Orbit</span>
+<h1>StrukKu Stellar</h1>
+<p>Indonesian receipts, parsed and arithmetic-checked by an agent, split
+between friends, and settled on Stellar — every split payment and the
+receipt's SHA-256 ledger hash in <b>one atomic transaction</b>.</p>
+
+<div class="card"><h2>Live testnet proof</h2>
+<p>Warung Bu Tini receipt: Rp55.000, split 3 ways. One transaction paid
+Sari and Budi their shares and anchored the ledger hash as memo hash.</p>
+<p>Tx: <a href="https://stellar.expert/explorer/testnet/tx/86e0f86d46915dedb7a4b993c5d09a146cc55f7cafac0750476af123b7d6f246"><code>86e0f86d…f246</code></a>
+· ledger 6463989 · memo hash verified against the receipt entry.</p></div>
+
+<div class="card"><h2>Why</h2>
+<p>Receipts in Indonesia still get split by screenshot and trust. Printed
+totals are sometimes wrong — StrukKu flags the discrepancy before anyone
+pays. The anchored hash makes the split auditable forever without putting
+private receipt data on chain.</p></div>
+
+<div class="card"><h2>Run it</h2>
+<p><code>npm install && npm test && npm run demo</code> — funds throwaway
+testnet accounts via friendbot, anchors a fresh receipt, prints the tx.</p></div>
+</main></body></html>
